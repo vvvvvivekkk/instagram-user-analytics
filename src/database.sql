@@ -1,5 +1,5 @@
-/* © 2023 Tushar Aggarwal. All rights reserved. 
-@https://github.com/tushar2704/
+/* © 2024 Vivek Reddy. All rights reserved. 
+@https://github.com/vvvvvivekkk/
 Instagram-User-Analytics
 */
 

@@ -82,7 +82,7 @@ To embark on this journey of Instagram User Analytics:
 
 1. **Prerequisites:** Ensure you have Python (version X.Y) installed along with required libraries listed in `requirements.txt`.
 
-2. **Clone the Repository:** Clone this repository to your local machine using `git clone https://github.com/tushar2704/instagram-user-analytics.git`.
+2. **Clone the Repository:** Clone this repository to your local machine using `git clone https://github.com/vvvvvivekkk/instagram-user-analytic    s.git`.
 
 3. **Dataset:** Download the "IG_analytics_dataset" from [link] and place it in the `data` directory.
 
@@ -95,11 +95,10 @@ The **Instagram User Analytics** project promises a deep dive into the intriguin
 
 This project is licensed under the [MIT License](LICENSE).
 ## Author
-- <ins><b>©2023 Tushar Aggarwal. All rights reserved</b></ins>
-- <b>[LinkedIn](https://www.linkedin.com/in/tusharaggarwalinseec/)</b>
-- <b>[Medium](https://medium.com/@tushar_aggarwal)</b> 
-- <b>[Tushar-Aggarwal.com](https://www.tushar-aggarwal.com/)</b>
-- <b>[New Kaggle](https://www.kaggle.com/tagg27)</b> 
+- <ins><b>©2024 Vivek Reddy. All rights reserved</b></ins>
+- <b>[LinkedIn](https://www.linkedin.com/in/vivekreddyaleti/)</b>
+- <b>[GitHub](https://www.github.com/vvvvvivekkk/)</b> 
+- <b>[Kaggle](https://www.kaggle.com/vivek0301c)</b> 
 
 ## Contact me!
-If you have any questions, suggestions, or just want to say hello, you can reach out to us at [Tushar Aggarwal](mailto:info@tushar-aggarwal.com). We would love to hear from you!
+If you have any questions, suggestions, or just want to say hello, you can reach out to us at [Vivek Reddy](https://www.linkedin.com/in/vivekreddyaleti/). We would love to hear from you!
